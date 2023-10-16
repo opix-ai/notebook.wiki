@@ -1,1 +1,1 @@
-# Python
+# [[Python|wiki/programming/python]]
